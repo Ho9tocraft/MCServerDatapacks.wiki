@@ -22,7 +22,7 @@ In addition, the current state of creation is represented by the following picto
 - :arrow_lower_right: Downward Revision
 ## Job Lists
 - タンク (TANK): 高HP、高防御力、低火力 (High Health, High DEF, Low Strength(Physical))
-  - :construction: ナイト (Paladin)
+  - :rotating_light: ナイト (Paladin)
   - :page_facing_up: 戦士 (Warrior)
   - :construction: 暗黒騎士 (Dark Knight)
   - :page_facing_up: ガンブレイカー (Gunbreaker)
