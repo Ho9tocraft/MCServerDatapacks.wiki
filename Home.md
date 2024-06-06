@@ -1,4 +1,4 @@
-# MCServerDatapacks wiki!
+# MCServerDatapacks wiki
 English descriptions are provided below the Japanese descriptions.
 
 ## Japanese Descriptions
